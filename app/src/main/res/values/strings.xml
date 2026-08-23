@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nabta</string>
+
+    <!--
+      IMPORTANT: point this at YOUR deployed backend from the Nabta web project
+      (the same Render URL you used for VITE_API_URL), ending in /api/.
+      Example: https://nabta-backend.onrender.com/api/
+      Using 10.0.2.2 below only works for an Android EMULATOR talking to a
+      backend running on your own computer's localhost — it will NOT work on
+      a real phone or once the emulator isn't on the same machine.
+    -->
+    <string name="api_base_url">https://nabta-api.onrender.com/api/</string>
+</resources>
